@@ -25,6 +25,7 @@
 * **`ploidyChiSqP`**: P-values derived from `ploidyChiSq`, in a matrix of the same dimensions.  Added by `AddPloidyChiSq`.
 * **`priorTimesLikelihood`**: A list of arrays, with one list element for each element of `priorProb` (each inheritance mode), and array dimensions identical to `genotypeLikelihood`.  Genotype priors multiplied by genotype likelihoods.  Added by `AddPriorTimesLikelihood`.  May be eliminated if `AddPriorTimesLikelihood` is consolidated into `AddGenotypePosteriorProb`.
 * **`posteriorProb`**: Genotype posterior probabilities.  A list of arrays, with one list element for each element of `priorProb` (each inheritance mode), and array dimensions identical to `genotypeLikelihood`, with allele copy number in the first dimension, taxa in the second dimension, and alleles in the third dimension.  Values should range from zero to one.  Added by `AddGenotypePosteriorProb`.
+* **`alleleFreqByTaxa`**: Estimated allele frequencies for the local population to which each taxon belongs.  Matrix with taxa in rows and alleles in columns, and values ranging from zero to one.
 
 # Attributes available using the `attr` function
 
