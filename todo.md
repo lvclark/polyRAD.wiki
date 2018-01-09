@@ -6,3 +6,4 @@ This additional functionality should become available in future releases of poly
 * Use genotypes at linked loci to inform the posterior probability distribution of genotypes.
 * Export to VCF.
 * Import from Stacks 2.0 when it is released.
+* Add functions to filter out loci based on number of alleles per sample, and/or rule out possible ploidies based on number of alleles per sample.
