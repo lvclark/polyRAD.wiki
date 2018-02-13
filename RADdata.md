@@ -34,7 +34,7 @@
 
 * **`"taxa"`**: A character vector listing all taxa names, in the same order as the rows of `alleleDepth`.  Can be retrieved using `GetTaxa`.
 * **`"nTaxa"`**: An integer indicating the number of taxa in the dataset.  Retrieved with the `nTaxa` function.
-* **`"nLoc"`**: An integer indicating the number of loci in `locTable`.
+* **`"nLoci"`**: An integer indicating the number of loci in `locTable`.
 * **`"contamRate"`**: A number ranging from zero to one (although in practice probably less than 0.01) indicating the expected sample cross-contamination rate.  Can later be edited using `SetContamRate` or retrieved using  `GetContamRate`.
 
 ## Attributes added by other functions
