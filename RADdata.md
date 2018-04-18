@@ -27,7 +27,8 @@
 * **`posteriorProb`**: Genotype posterior probabilities.  A list of arrays, with one list element for each element of `priorProb` (each inheritance mode), and array dimensions identical to `genotypeLikelihood`, with allele copy number in the first dimension, taxa in the second dimension, and alleles in the third dimension.  Values should range from zero to one.  Added by `AddGenotypePosteriorProb`.
 * **`alleleFreqByTaxa`**: Estimated allele frequencies for the local population to which each taxon belongs.  Matrix with taxa in rows and alleles in columns, and values ranging from zero to one.  Added by `AddAlleleFreqByTaxa`.
 * **`PCA`**: A matrix of principal component analysis scores with taxa in rows and PC axes in columns.  Added by `AddPCA`.
-* **`alleleLinkages`**: A list with one item per allele in the dataset.  Each item is a data frame, with allele numbers in the first column and correlation coefficients in the second column, listing alleles that can be used for predicting the genotype at a given allele.  Added by `IteratePopStructLD`.
+* **`alleleLinkages`**: A list with one item per allele in the dataset.  Each item is a list of two vectors, with allele numbers in the first column and correlation coefficients in the second column, listing alleles that can be used for predicting the genotype at a given allele.  Added by `AddAlleleLinkages`.
+* **`priorProbLD`**: A list of arrays in the same dimensions as `posteriorProb`; there is one array for each possible ploidy, and arrays have allele copy number in the first dimension, taxa in the second dimension, and alleles in the third dimension.  These are prior genotype probabilities based on linked loci only.  Added by `AddGenotypePriorProb_LD`.
 
 # Attributes available using the `attr` function
 
