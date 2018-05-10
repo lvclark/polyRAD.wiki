@@ -30,6 +30,7 @@
 * **`alleleLinkages`**: A list with one item per allele in the dataset.  Each item is a list of two vectors, with allele numbers in the first column and correlation coefficients in the second column, listing alleles that can be used for predicting the genotype at a given allele.  Added by `AddAlleleLinkages`.
 * **`priorProbLD`**: A list of arrays in the same dimensions as `posteriorProb`; there is one array for each possible ploidy, and arrays have allele copy number in the first dimension, taxa in the second dimension, and alleles in the third dimension.  These are prior genotype probabilities based on linked loci only.  Added by `AddGenotypePriorProb_LD`.
 * **`likelyGeno_donor` and `likelyGeno_recurrent`**: Matrices formatted like the output of `GetLikelyGen`; these have alleles in columns, and possible ploidies in rows, ignoring differences between auto and allopolyploid types.  Rows are named by total ploidy.  Numbers in the matrix indicate the likely allele copy number.  These slots are added by `AddGenotypePriorProb_Mapping2Parents` to indicate the likely genotypes of the two parents, after correction based on progeny allele frequencies.
+* **`donorPloidies` and `recurrentPloidies`**: Lists in the same format as `possiblePloidies` indicating the parent ploidy corresponding to each ploidy listed in `priorProbPloidies`.  Added by `AddGenotypePriorProb_Mapping2Parents`.
 
 # Attributes available using the `attr` function
 
